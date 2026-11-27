@@ -1,26 +1,66 @@
+body{
+background-image:url();    
+}
+
+.chat{
+display:flex;
+width:80px;
+}
+
+.nivel{
+display:flex;
+flex-wrap:wrap;
+flex-direction:column;
+}
+
+.ataques{
+display:flex;
+}
+
 .contrario{
 display:flex;
-width:auto;
+width:100%;
+justify-content: space-between;
+align-items: center;
+margin-bottom:367px;
 }
 
 .datos{
 display: flex;
 width: auto;
+background-color: gray;    
 }
 
 .nosotros{
 display:flex;
-width:auto;
-justify-content: space-around;
+width:100%;
+justify-content: right;
 align-items: center;
-
 }
 
-.datos{
-background-color: gray;    
+
+.pokemon{
+    margin-left: 20%; 
 }
 
 .campo{
 display: flex; 
-flex-direction: column;   
+flex-direction: column;
+flex-wrap: wrap;
+}
+
+.vida {
+    width: 200px;
+    height: 12px;
+    background-color: #555;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 10px;
+}
+
+.hp {
+    width: 100%;
+    height: 100%;
+    background-color: green;
+    transition: width 0.4s;
 }

@@ -25,10 +25,19 @@ align-items: center;
 margin-bottom:367px;
 }
 
-.datos{
+.datos2{
 display: flex;
 width: auto;
-background-color: gray;    
+background-color:#666565;  
+margin-left: 15%;
+margin-right: 1%;
+}
+
+.datos1{
+display:flex;
+width: auto;
+background-color:#666565;
+margin-left: 1%;
 }
 
 .nosotros{
